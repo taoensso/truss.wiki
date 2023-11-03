@@ -22,7 +22,7 @@ You give it a predicate, and an argument that you believe should satisfy the pre
 For example:
 
 ```clojure
-(defn greet 
+(defn greet
   "Given a string username, prints a greeting message."
   [username]
   (println "hello" (have string? username)))
